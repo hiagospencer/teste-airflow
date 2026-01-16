@@ -1,0 +1,16 @@
+[2026-01-16T21:07:02.504+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: user_pipeline_clean_code.check_users scheduled__2026-01-15T00:00:00+00:00 [queued]>
+[2026-01-16T21:07:02.514+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: user_pipeline_clean_code.check_users scheduled__2026-01-15T00:00:00+00:00 [queued]>
+[2026-01-16T21:07:02.515+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-01-16T21:07:02.532+0000] {taskinstance.py:2191} INFO - Executing <Task(BranchPythonOperator): check_users> on 2026-01-15 00:00:00+00:00
+[2026-01-16T21:07:02.538+0000] {standard_task_runner.py:60} INFO - Started process 229 to run task
+[2026-01-16T21:07:02.543+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'user_pipeline_clean_code', 'check_users', 'scheduled__2026-01-15T00:00:00+00:00', '--job-id', '8', '--raw', '--subdir', 'DAGS_FOLDER/user_pipeline_dag.py', '--cfg-path', '/tmp/tmpf0r9_90r']
+[2026-01-16T21:07:02.546+0000] {standard_task_runner.py:88} INFO - Job 8: Subtask check_users
+[2026-01-16T21:07:02.606+0000] {task_command.py:423} INFO - Running <TaskInstance: user_pipeline_clean_code.check_users scheduled__2026-01-15T00:00:00+00:00 [running]> on host d4bb861c309d
+[2026-01-16T21:07:02.691+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='user_pipeline_clean_code' AIRFLOW_CTX_TASK_ID='check_users' AIRFLOW_CTX_EXECUTION_DATE='2026-01-15T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-15T00:00:00+00:00'
+[2026-01-16T21:07:02.702+0000] {python.py:201} INFO - Done. Returned value was: validate_users
+[2026-01-16T21:07:02.703+0000] {branch.py:35} INFO - Branch into validate_users
+[2026-01-16T21:07:02.704+0000] {skipmixin.py:178} INFO - Following branch validate_users
+[2026-01-16T21:07:02.720+0000] {skipmixin.py:244} INFO - Skipping tasks []
+[2026-01-16T21:07:02.754+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=user_pipeline_clean_code, task_id=check_users, execution_date=20260115T000000, start_date=20260116T210702, end_date=20260116T210702
+[2026-01-16T21:07:02.796+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-01-16T21:07:02.837+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

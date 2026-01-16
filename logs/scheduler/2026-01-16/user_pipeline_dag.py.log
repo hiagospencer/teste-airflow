@@ -1,0 +1,611 @@
+[2026-01-16T20:58:31.827+0000] {processor.py:161} INFO - Started process (PID=1342) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:58:31.829+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T20:58:31.832+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:58:31.832+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:58:31.960+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:58:31.945+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T20:58:31.967+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:58:32.013+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.191 seconds
+[2026-01-16T20:59:02.197+0000] {processor.py:161} INFO - Started process (PID=1352) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:02.198+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T20:59:02.199+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:02.199+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:02.230+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:02.225+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T20:59:02.233+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:02.261+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.068 seconds
+[2026-01-16T20:59:32.912+0000] {processor.py:161} INFO - Started process (PID=1362) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:32.914+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T20:59:32.916+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:32.915+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:32.951+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:32.944+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T20:59:32.952+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:32.982+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.074 seconds
+[2026-01-16T20:59:33.973+0000] {processor.py:161} INFO - Started process (PID=1367) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:33.975+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T20:59:33.977+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:33.976+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:34.081+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:34.071+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T20:59:34.084+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:34.114+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.145 seconds
+[2026-01-16T20:59:37.090+0000] {processor.py:161} INFO - Started process (PID=1372) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:37.092+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T20:59:37.094+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:37.094+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:37.152+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:37.144+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T20:59:37.155+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:37.191+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.105 seconds
+[2026-01-16T20:59:44.242+0000] {processor.py:161} INFO - Started process (PID=1382) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:44.243+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T20:59:44.246+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:44.245+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:44.311+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:44.303+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from gesrc.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'gesrc'
+[2026-01-16T20:59:44.315+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:44.342+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.104 seconds
+[2026-01-16T20:59:46.415+0000] {processor.py:161} INFO - Started process (PID=1387) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:46.417+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T20:59:46.418+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:46.418+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:46.502+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:46.493+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from gettisrc.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'gettisrc'
+[2026-01-16T20:59:46.507+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:46.539+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.128 seconds
+[2026-01-16T20:59:48.451+0000] {processor.py:161} INFO - Started process (PID=1392) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:48.453+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T20:59:48.456+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:48.455+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:48.524+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:48.515+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from gettimgsrc.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'gettimgsrc'
+[2026-01-16T20:59:48.527+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:48.554+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.110 seconds
+[2026-01-16T20:59:51.503+0000] {processor.py:161} INFO - Started process (PID=1397) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:51.505+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T20:59:51.506+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:51.506+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:51.583+0000] {logging_mixin.py:188} INFO - [2026-01-16T20:59:51.576+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T20:59:51.585+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T20:59:51.624+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.124 seconds
+[2026-01-16T21:00:04.775+0000] {processor.py:161} INFO - Started process (PID=1402) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:04.776+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:00:04.778+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:04.778+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:04.806+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:04.805+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 839, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 976, in get_code
+  File "<frozen importlib._bootstrap_external>", line 906, in source_to_code
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 11
+    from gett
+            ^
+SyntaxError: invalid syntax
+[2026-01-16T21:00:04.807+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:04.842+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.070 seconds
+[2026-01-16T21:00:07.826+0000] {processor.py:161} INFO - Started process (PID=1407) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:07.828+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:00:07.830+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:07.829+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:07.868+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:07.866+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 839, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 976, in get_code
+  File "<frozen importlib._bootstrap_external>", line 906, in source_to_code
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 11
+    from getting
+               ^
+SyntaxError: invalid syntax
+[2026-01-16T21:00:07.869+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:07.904+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.083 seconds
+[2026-01-16T21:00:11.342+0000] {processor.py:161} INFO - Started process (PID=1417) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:11.345+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:00:11.346+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:11.346+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:11.375+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:11.373+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 839, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 976, in get_code
+  File "<frozen importlib._bootstrap_external>", line 906, in source_to_code
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 11
+    from getting_s
+                 ^
+SyntaxError: invalid syntax
+[2026-01-16T21:00:11.376+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:11.429+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.092 seconds
+[2026-01-16T21:00:13.511+0000] {processor.py:161} INFO - Started process (PID=1422) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:13.513+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:00:13.514+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:13.514+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:13.540+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:13.539+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 839, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 976, in get_code
+  File "<frozen importlib._bootstrap_external>", line 906, in source_to_code
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 11
+    from getting_started
+                       ^
+SyntaxError: invalid syntax
+[2026-01-16T21:00:13.540+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:13.567+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.060 seconds
+[2026-01-16T21:00:19.594+0000] {processor.py:161} INFO - Started process (PID=1427) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:19.596+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:00:19.598+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:19.597+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:19.665+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:19.656+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T21:00:19.668+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:19.697+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.106 seconds
+[2026-01-16T21:00:22.745+0000] {processor.py:161} INFO - Started process (PID=1432) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:22.747+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:00:22.748+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:22.748+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:22.791+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:22.789+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 839, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 976, in get_code
+  File "<frozen importlib._bootstrap_external>", line 906, in source_to_code
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 11
+    from src
+           ^
+SyntaxError: invalid syntax
+[2026-01-16T21:00:22.792+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:22.827+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.085 seconds
+[2026-01-16T21:00:25.847+0000] {processor.py:161} INFO - Started process (PID=1437) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:25.849+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:00:25.850+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:25.850+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:25.887+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:25.886+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 839, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 976, in get_code
+  File "<frozen importlib._bootstrap_external>", line 906, in source_to_code
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 11
+    from ./src
+          ^
+SyntaxError: invalid syntax
+[2026-01-16T21:00:25.888+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:25.926+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.084 seconds
+[2026-01-16T21:00:27.008+0000] {processor.py:161} INFO - Started process (PID=1442) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:27.009+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:00:27.011+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:27.011+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:27.051+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:27.050+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 839, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 976, in get_code
+  File "<frozen importlib._bootstrap_external>", line 906, in source_to_code
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 11
+    from ./s
+          ^
+SyntaxError: invalid syntax
+[2026-01-16T21:00:27.053+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:27.080+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.076 seconds
+[2026-01-16T21:00:30.037+0000] {processor.py:161} INFO - Started process (PID=1447) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:30.039+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:00:30.041+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:30.040+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:30.074+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:30.073+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 839, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 976, in get_code
+  File "<frozen importlib._bootstrap_external>", line 906, in source_to_code
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 11
+    from
+        ^
+SyntaxError: invalid syntax
+[2026-01-16T21:00:30.074+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:30.107+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.073 seconds
+[2026-01-16T21:00:38.141+0000] {processor.py:161} INFO - Started process (PID=1452) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:38.143+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:00:38.144+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:38.144+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:38.207+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:00:38.200+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T21:00:38.209+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:00:38.238+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.100 seconds
+[2026-01-16T21:01:08.656+0000] {processor.py:161} INFO - Started process (PID=1462) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:01:08.659+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:01:08.662+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:01:08.661+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:01:08.720+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:01:08.711+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T21:01:08.724+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:01:08.762+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.115 seconds
+[2026-01-16T21:01:39.247+0000] {processor.py:161} INFO - Started process (PID=1472) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:01:39.249+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:01:39.251+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:01:39.250+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:01:39.282+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:01:39.279+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T21:01:39.284+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:01:39.323+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.080 seconds
+[2026-01-16T21:02:09.626+0000] {processor.py:161} INFO - Started process (PID=1482) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:02:09.628+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:02:09.630+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:02:09.629+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:02:09.668+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:02:09.662+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T21:02:09.670+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:02:09.697+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.076 seconds
+[2026-01-16T21:02:40.176+0000] {processor.py:161} INFO - Started process (PID=1492) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:02:40.177+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:02:40.179+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:02:40.179+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:02:40.214+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:02:40.207+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T21:02:40.217+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:02:40.257+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.085 seconds
+[2026-01-16T21:03:10.570+0000] {processor.py:161} INFO - Started process (PID=1502) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:03:10.572+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:03:10.573+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:03:10.573+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:03:10.611+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:03:10.605+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T21:03:10.614+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:03:10.641+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.074 seconds
+[2026-01-16T21:03:41.267+0000] {processor.py:161} INFO - Started process (PID=1512) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:03:41.268+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:03:41.270+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:03:41.270+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:03:41.302+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:03:41.296+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T21:03:41.305+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:03:41.334+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.071 seconds
+[2026-01-16T21:04:11.723+0000] {processor.py:161} INFO - Started process (PID=1522) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:04:11.724+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:04:11.726+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:04:11.725+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:04:11.759+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:04:11.752+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T21:04:11.761+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:04:11.786+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.066 seconds
+[2026-01-16T21:05:09.919+0000] {processor.py:161} INFO - Started process (PID=171) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:05:09.921+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:05:09.923+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:05:09.923+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:05:09.948+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:05:09.943+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T21:05:09.950+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:05:09.991+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.077 seconds
+[2026-01-16T21:05:40.078+0000] {processor.py:161} INFO - Started process (PID=181) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:05:40.081+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:05:40.082+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:05:40.082+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:05:40.126+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:05:40.116+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 7, in <module>
+    from src.repositories.user_repository import fetch_users
+ModuleNotFoundError: No module named 'src'
+[2026-01-16T21:05:40.129+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:05:40.166+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.095 seconds
+[2026-01-16T21:06:10.750+0000] {processor.py:161} INFO - Started process (PID=191) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:10.752+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:06:10.754+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:10.753+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:11.100+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:11.235+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:11.234+0000] {override.py:1769} INFO - Created Permission View: can read on DAG:user_pipeline_clean_code
+[2026-01-16T21:06:11.248+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:11.247+0000] {override.py:1769} INFO - Created Permission View: can edit on DAG:user_pipeline_clean_code
+[2026-01-16T21:06:11.255+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:11.254+0000] {override.py:1769} INFO - Created Permission View: can delete on DAG:user_pipeline_clean_code
+[2026-01-16T21:06:11.256+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:11.255+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:06:11.267+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:11.266+0000] {dag.py:3058} INFO - Creating ORM DAG for user_pipeline_clean_code
+[2026-01-16T21:06:11.281+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:11.280+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-15 00:00:00+00:00, run_after=2026-01-16 00:00:00+00:00
+[2026-01-16T21:06:11.307+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.562 seconds
+[2026-01-16T21:06:28.701+0000] {processor.py:161} INFO - Started process (PID=201) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:28.703+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:06:28.705+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:28.705+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:28.758+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:28.756+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 839, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 976, in get_code
+  File "<frozen importlib._bootstrap_external>", line 906, in source_to_code
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 10
+    from pl
+          ^
+SyntaxError: invalid syntax
+[2026-01-16T21:06:28.759+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:28.800+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.105 seconds
+[2026-01-16T21:06:29.830+0000] {processor.py:161} INFO - Started process (PID=206) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:29.832+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:06:29.834+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:29.833+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:29.859+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:29.858+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 839, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 976, in get_code
+  File "<frozen importlib._bootstrap_external>", line 906, in source_to_code
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 10
+    from sr
+          ^
+SyntaxError: invalid syntax
+[2026-01-16T21:06:29.860+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:29.893+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.065 seconds
+[2026-01-16T21:06:30.882+0000] {processor.py:161} INFO - Started process (PID=211) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:30.884+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:06:30.886+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:30.885+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:30.913+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:30.911+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/user_pipeline_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 839, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 976, in get_code
+  File "<frozen importlib._bootstrap_external>", line 906, in source_to_code
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/user_pipeline_dag.py", line 10
+    from src
+           ^
+SyntaxError: invalid syntax
+[2026-01-16T21:06:30.914+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:30.942+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.063 seconds
+[2026-01-16T21:06:33.996+0000] {processor.py:161} INFO - Started process (PID=216) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:33.997+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:06:33.999+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:33.998+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:34.215+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:06:34.231+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:34.231+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:06:34.258+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:06:34.258+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-15 00:00:00+00:00, run_after=2026-01-16 00:00:00+00:00
+[2026-01-16T21:06:34.308+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.317 seconds
+[2026-01-16T21:07:04.368+0000] {processor.py:161} INFO - Started process (PID=233) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:07:04.370+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:07:04.371+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:07:04.371+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:07:04.445+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:07:04.478+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:07:04.477+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:07:04.507+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:07:04.507+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:07:04.545+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.182 seconds
+[2026-01-16T21:07:34.805+0000] {processor.py:161} INFO - Started process (PID=252) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:07:34.807+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:07:34.809+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:07:34.808+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:07:34.963+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:07:34.995+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:07:34.994+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:07:35.023+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:07:35.022+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:07:35.056+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.256 seconds
+[2026-01-16T21:08:05.414+0000] {processor.py:161} INFO - Started process (PID=262) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:08:05.416+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:08:05.419+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:08:05.418+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:08:05.645+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:08:05.684+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:08:05.684+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:08:05.712+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:08:05.711+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:08:05.742+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.332 seconds
+[2026-01-16T21:08:35.901+0000] {processor.py:161} INFO - Started process (PID=272) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:08:35.903+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:08:35.905+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:08:35.904+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:08:36.048+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:08:36.076+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:08:36.075+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:08:36.098+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:08:36.098+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:08:36.134+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.239 seconds
+[2026-01-16T21:09:06.522+0000] {processor.py:161} INFO - Started process (PID=282) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:09:06.524+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:09:06.525+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:09:06.525+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:09:06.726+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:09:06.755+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:09:06.755+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:09:06.777+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:09:06.777+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:09:06.813+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.295 seconds
+[2026-01-16T21:09:37.004+0000] {processor.py:161} INFO - Started process (PID=292) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:09:37.007+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:09:37.009+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:09:37.008+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:09:37.143+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:09:37.174+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:09:37.174+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:09:37.199+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:09:37.198+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:09:37.230+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.230 seconds
+[2026-01-16T21:10:07.381+0000] {processor.py:161} INFO - Started process (PID=302) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:10:07.382+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:10:07.383+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:10:07.383+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:10:07.465+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:10:07.493+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:10:07.493+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:10:07.517+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:10:07.517+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:10:07.543+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.166 seconds
+[2026-01-16T21:10:38.133+0000] {processor.py:161} INFO - Started process (PID=312) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:10:38.135+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:10:38.139+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:10:38.138+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:10:38.454+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:10:38.497+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:10:38.497+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:10:38.526+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:10:38.526+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:10:38.574+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.445 seconds
+[2026-01-16T21:11:08.670+0000] {processor.py:161} INFO - Started process (PID=323) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:11:08.672+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:11:08.674+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:11:08.673+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:11:08.881+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:11:08.911+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:11:08.911+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:11:08.933+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:11:08.933+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:11:08.958+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.292 seconds
+[2026-01-16T21:11:39.203+0000] {processor.py:161} INFO - Started process (PID=348) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:11:39.204+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:11:39.206+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:11:39.205+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:11:39.297+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:11:39.326+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:11:39.326+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:11:39.351+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:11:39.351+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:11:39.382+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.183 seconds
+[2026-01-16T21:12:09.754+0000] {processor.py:161} INFO - Started process (PID=358) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:12:09.756+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:12:09.758+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:12:09.758+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:12:10.039+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:12:10.079+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:12:10.079+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:12:10.105+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:12:10.104+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:12:10.132+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.381 seconds
+[2026-01-16T21:12:40.296+0000] {processor.py:161} INFO - Started process (PID=368) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:12:40.297+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:12:40.299+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:12:40.298+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:12:40.414+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:12:40.452+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:12:40.452+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:12:40.476+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:12:40.476+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:12:40.506+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.214 seconds
+[2026-01-16T21:13:10.942+0000] {processor.py:161} INFO - Started process (PID=378) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:13:10.944+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:13:10.946+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:13:10.945+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:13:11.078+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:13:11.107+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:13:11.107+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:13:11.130+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:13:11.129+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:13:11.166+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.228 seconds
+[2026-01-16T21:13:41.580+0000] {processor.py:161} INFO - Started process (PID=388) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:13:41.582+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:13:41.583+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:13:41.583+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:13:41.827+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:13:41.862+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:13:41.861+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:13:41.887+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:13:41.887+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:13:41.917+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.341 seconds
+[2026-01-16T21:14:12.850+0000] {processor.py:161} INFO - Started process (PID=398) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:14:12.852+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:14:12.853+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:14:12.853+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:14:13.087+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:14:13.115+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:14:13.115+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:14:13.138+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:14:13.137+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:14:13.168+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.322 seconds
+[2026-01-16T21:14:43.837+0000] {processor.py:161} INFO - Started process (PID=408) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:14:43.839+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:14:43.841+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:14:43.840+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:14:44.038+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:14:44.071+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:14:44.071+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:14:44.102+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:14:44.101+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:14:44.139+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.306 seconds
+[2026-01-16T21:15:14.688+0000] {processor.py:161} INFO - Started process (PID=418) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:15:14.690+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:15:14.692+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:15:14.692+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:15:14.895+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:15:14.937+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:15:14.937+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:15:14.971+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:15:14.970+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:15:15.014+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.331 seconds
+[2026-01-16T21:15:45.315+0000] {processor.py:161} INFO - Started process (PID=428) to work on /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:15:45.318+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/user_pipeline_dag.py for tasks to queue
+[2026-01-16T21:15:45.320+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:15:45.320+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:15:45.533+0000] {processor.py:840} INFO - DAG(s) 'user_pipeline_clean_code' retrieved from /opt/airflow/dags/user_pipeline_dag.py
+[2026-01-16T21:15:45.572+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:15:45.571+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-01-16T21:15:45.607+0000] {logging_mixin.py:188} INFO - [2026-01-16T21:15:45.607+0000] {dag.py:3823} INFO - Setting next_dagrun for user_pipeline_clean_code to 2026-01-16 00:00:00+00:00, run_after=2026-01-17 00:00:00+00:00
+[2026-01-16T21:15:45.642+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/user_pipeline_dag.py took 0.332 seconds
